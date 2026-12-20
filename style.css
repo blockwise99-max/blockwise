@@ -1,0 +1,5 @@
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;color:#1b2a6b;background:linear-gradient(#5ec8ff,#1b2a6b) fixed}
+main{max-width:760px;margin:40px auto;background:#fff;border-radius:18px;padding:32px 40px;box-shadow:0 10px 40px #0003}
+header{display:flex;align-items:center;gap:16px}header img{width:72px;height:72px;border-radius:16px}
+h1{margin:0}a{color:#1b2a6b}nav{margin:18px 0 8px;font-weight:600}nav a{margin-right:18px}
+.tag{color:#555}footer{margin-top:32px;font-size:14px;color:#555}
